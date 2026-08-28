@@ -47,7 +47,7 @@ Systems Engineering student at
 
 ---
 
-<h2>⚙️ Frameworks & Libraries</h2>
+<h2>⚙️  Frameworks & Libraries</h2>
 
 <a href="https://react.dev/">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
